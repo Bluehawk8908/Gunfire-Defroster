@@ -69,8 +69,8 @@ namespace GunfireDefrost
             minimum = cfg.CreateEntry<float>("Minimum frost", 0.1f);
             minimum.Comment = "default: 0.1 - capped at 0";
 
-            maximum = cfg.CreateEntry<float>("Maximum frost", 0.85f);
-            maximum.Comment = "default: 0.85 - capped at 1";
+            maximum = cfg.CreateEntry<float>("Maximum frost", 0.95f);
+            maximum.Comment = "default: 0.95 - capped at 1";
         }
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)
