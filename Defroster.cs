@@ -32,7 +32,7 @@ namespace GunfireDefrost
 
             float curVal = materials[0].GetFloat("_Global_SnowLevel");
             if (broker.IsVisiblyOnFire) {
-                if (curVal <= 0f) { enabled = false; MelonLogger.Msg("Vehicle fully defrosted by fire, shutting down Defroster."); return; }
+                if (curVal <= 0f) { enabled = false; return; }
                 foreach (Material net in materials) {
                     net.SetFloat("_Global_SnowLevel", curVal - (Time.deltaTime / 100f));
                 }
